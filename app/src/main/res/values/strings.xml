@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Volume to Sleep</string>
+    <string name="accessibility_service_label">Volume Sleep Key Mapper</string>
+    <string name="accessibility_service_description">Intercepts volume button presses to put your device to sleep / lock the screen.</string>
+    <string name="device_admin_label">Volume Sleep Lock Manager</string>
+    <string name="device_admin_description">Allows Volume to Sleep app to turn off the screen.</string>
+</resources>
