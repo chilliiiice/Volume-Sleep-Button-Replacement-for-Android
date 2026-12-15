@@ -4,6 +4,14 @@ An Android utility app designed to remap your physical **volume buttons** to act
 
 ---
 
+## 📥 Download APK (For Non-Tech Users)
+If you just want to install the app on your phone without building code:
+1. Go to the [Releases Page](../../releases) of this repository.
+2. Download the latest `app-debug.apk` (or release APK) file.
+3. Open the downloaded file on your Android phone and tap **Install** (you may need to allow installation from unknown sources).
+
+---
+
 ## 🌟 Why Volume to Sleep?
 
 Is your phone's power button broken, sticking, or completely dead? Do you want to avoid wearing out your physical power button or need an easy way to lock your screen? 
